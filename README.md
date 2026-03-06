@@ -4,5 +4,5 @@
 
 # как запустить
 
-1. Отройте файл server.py с помощью команды uvicorn server:app -- reload 
+1. Откройте файл server.py с помощью команды uvicorn server:app -- reload 
 2. Откройте файл client.py и в терминале напишите команду python3 client.py
